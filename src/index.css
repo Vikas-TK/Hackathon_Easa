@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 34 33% 93%;
+    --foreground: 16 6% 16%;
+
+    --card: 36 30% 96%;
+    --card-foreground: 16 6% 16%;
+
+    --popover: 36 30% 96%;
+    --popover-foreground: 16 6% 16%;
+
+    --primary: 22 52% 50%;
+    --primary-foreground: 36 30% 96%;
+
+    --secondary: 105 16% 52%;
+    --secondary-foreground: 36 30% 96%;
+
+    --muted: 34 20% 88%;
+    --muted-foreground: 16 6% 45%;
+
+    --accent: 105 16% 52%;
+    --accent-foreground: 36 30% 96%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 36 30% 96%;
+
+    --border: 34 20% 82%;
+    --input: 34 20% 82%;
+    --ring: 22 52% 50%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 34 25% 90%;
+    --sidebar-foreground: 16 6% 16%;
+    --sidebar-primary: 22 52% 50%;
+    --sidebar-primary-foreground: 36 30% 96%;
+    --sidebar-accent: 105 16% 52%;
+    --sidebar-accent-foreground: 36 30% 96%;
+    --sidebar-border: 34 20% 82%;
+    --sidebar-ring: 22 52% 50%;
+
+    --font-display: 'DM Serif Display', serif;
+    --font-body: 'Inter', sans-serif;
+
+    --gradient-hero: linear-gradient(135deg, hsl(22 52% 50%), hsl(22 52% 40%));
+    --gradient-sage: linear-gradient(135deg, hsl(105 16% 52%), hsl(105 20% 42%));
+    --gradient-warm: linear-gradient(135deg, hsl(34 33% 93%), hsl(36 30% 88%));
+    --shadow-card: 0 4px 24px -4px hsl(16 6% 16% / 0.08);
+    --shadow-elevated: 0 12px 40px -8px hsl(16 6% 16% / 0.12);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  .gradient-sage {
+    background: var(--gradient-sage);
+  }
+}
